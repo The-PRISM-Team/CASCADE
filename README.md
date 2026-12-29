@@ -1,3 +1,3 @@
-# Project \[PUBLIC CODENAME]
+# Project CASCADE (v0.1.0)
 
-\[DESCRIPTION]
+A proof-of-work gateway for human verification.
